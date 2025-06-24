@@ -1,0 +1,16 @@
+
+✅ Em Python, tuplas (tuple) são imutáveis — depois de criadas, não é possível alterar, 
+adicionar ou remover elementos.
+
+🟨 Estruturas imutáveis em Java (equivalentes conceituais à tuple de Python):
+1. List.of(...) / Set.of(...) / Map.of(...)
+
+import java.util.List;
+
+List<String> nomes = List.of("Lara", "Ibra", "Flávia");
+// nomes.add("Ramon");  // Lança UnsupportedOperationException
+
+public record Pessoa(String nome, int idade) {}
+
+Pessoa p = new Pessoa("Ibra", 22);
+// p.nome = "Outro" → Erro! os campos são `final` por padrão
